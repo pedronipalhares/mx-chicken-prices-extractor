@@ -2,7 +2,7 @@
 
 Follow Mexican chicken prices by cut. Changes in the mix of products can distort a simple average across quotations.
 
-**Poultry and eggs** · Python 3.11 · [Portfolio index](https://github.com/pedronipalhares/equity-research-data)
+**Poultry and eggs** · Python 3.11 · [Portfolio index](https://github.com/pedronipalhares/br-slaughter-ibge-extractor/tree/portfolio)
 
 > **Download verified** · The live run produced 4 local file(s) and passed the runner’s output checks. This confirms retrieval at test time. It does not establish that every historical period is complete.
 
