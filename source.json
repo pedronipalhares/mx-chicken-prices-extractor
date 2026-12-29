@@ -1,0 +1,25 @@
+{
+  "name": "Mexico · Chicken prices",
+  "hosts": [
+    "www.economia-sniim.gob.mx"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "mx_chicken_prices",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "MX_CHICKEN_PRICES_BY_CUT_DAILY.csv",
+          "MX_CHICKEN_PRICES_BY_CUT_MONTHLY.csv",
+          "MX_CHICKEN_PRICES_DAILY.csv",
+          "MX_CHICKEN_PRICES_MONTHLY.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
